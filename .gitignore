@@ -1,0 +1,4 @@
+# Local database exports and temporary files
+*.log
+*.tmp
+.DS_Store
