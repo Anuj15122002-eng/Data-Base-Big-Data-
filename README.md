@@ -1,7 +1,5 @@
 # Food Delivery Database
 
-## About the project
-
 For this project, I designed a MySQL database for a fictional food delivery service. The idea is to keep the main information about an order in one place, from the customer choosing food to the order being delivered.
 
 The database stores details about customers, restaurants, menu items, orders, payments and delivery partners. I chose this topic because these parts are connected, which makes it a good example for practising relational database design.
@@ -18,14 +16,12 @@ The database is split into 10 tables:
 
 I have also included sample records and SQL examples using joins, aggregate functions, subqueries, a CTE and a window function. There are also views, indexes, triggers and transaction examples.
 
-## What you need
+## What u need
 
 - MySQL Server 8.0.18 or newer.
 - MySQL Workbench or the MySQL command-line client.
 
 The scripts use MySQL features and do not need any extra software packages.
-
-## Setting up the database
 
 Run the SQL files in the order below:
 
